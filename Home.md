@@ -13,10 +13,9 @@ and may change between releases.
 
 ### 2. Where's the documentation?
 
-- The Doxygen API reference for the public headers can be generated with
-  `make doxygen` and browsed from `doc/html/index.html`; it will be
-  published at <https://openidc.github.io/liboauth2/> once the Docs
-  workflow on `master` is live.
+- The Doxygen API reference for the public headers is published at
+  <https://openidc.github.io/liboauth2/> and can be generated locally with
+  `make doxygen` (then browse `doc/html/index.html`).
 - The [README](https://github.com/OpenIDC/liboauth2/blob/master/README.md)
   covers the features, dependencies and build instructions.
 - The [ChangeLog](https://github.com/OpenIDC/liboauth2/blob/master/ChangeLog)
